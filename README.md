@@ -1,2 +1,2 @@
-# Equipo-1_E4_Git
+# Equipo-2_E4_Git
 Tarea en Github
