@@ -1,0 +1,19 @@
+# Archivos temporales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuración local y sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporales de Jupyter y logs
+.ipynb_checkpoints/
+*.log
