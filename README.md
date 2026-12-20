@@ -45,9 +45,9 @@ python src/pipeline.py
 | **Total** | **100,000** | **84** | **8.4 MB** | **12.5 KB** | **3.92** |
 
 ## Revisión Cruzada
-Revisamos el repositorio del otro equipo:
+Pendiente de revisación
 https://github.com/rocrisbu0374-design/CMP-Grandes-Volumenes-Datos
-Ver documento: Equipo2_E5_Pipeline.pdf
+
 
 ## Link de Google Sheets
-https://docs.google.com/spreadsheets/d/1U4zX5zG6oG0F3Pz5W0Xg5Z6xJ4pXr1YtU7Z6r1xY/edit?gid=0#gid=0
+Pendiente
